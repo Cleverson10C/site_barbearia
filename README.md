@@ -1,8 +1,19 @@
-# Barbearia Estilo
+# 💈 Barbearia Estilo
 
-Site estático de apresentação de uma barbearia, feito com HTML, CSS e JavaScript. O agendamento é combinado diretamente com o proprietário pelo WhatsApp; o site não envia nem armazena dados de clientes.
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-## Rodar localmente
+## 📋 Sobre o projeto
+
+Site estático para apresentar os serviços e facilitar o contato com a Barbearia Estilo. O agendamento é combinado diretamente com o proprietário pelo WhatsApp.
+
+## ✨ Funcionalidades
+
+- Apresentação da barbearia e galeria de imagens.
+- Botão de agendamento que abre uma conversa no WhatsApp com mensagem inicial.
+
+## 🚀 Como executar
 
 Na raiz do projeto, inicie um servidor estático:
 
@@ -12,8 +23,16 @@ py -m http.server 5500
 
 Abra `http://127.0.0.1:5500` no navegador. Não é necessário iniciar uma API, banco de dados ou painel administrativo.
 
-## Contato pelo WhatsApp
+## 🔗 Contato pelo WhatsApp
 
 O botão de agendamento abre uma conversa com uma mensagem inicial. Para alterar o contato, atualize o número no link `https://wa.me/` e o telefone exibido na seção de contato em `index.html`. O número do link deve conter apenas código do país, DDD e número.
 
 As imagens da galeria carregam do Unsplash e precisam de conexão com a internet.
+
+## 👨‍💻 Desenvolvedor
+
+**Cleverson dos Passos**
+
+[![GitHub](https://img.shields.io/badge/GitHub-Cleverson10C-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Cleverson10C)
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-www.cleversondev.com.br-0F766E?style=for-the-badge)](https://www.cleversondev.com.br/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Cleverson%20dos%20Passos-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/cleverson-dos-passos/)
