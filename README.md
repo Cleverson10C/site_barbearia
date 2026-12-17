@@ -26,6 +26,25 @@ A página usa HTML, CSS e JavaScript, e o agendamento acontece fora do site, na 
 - Apresentação da barbearia e galeria de imagens.
 - Botão de agendamento que abre uma conversa no WhatsApp com mensagem inicial.
 
+## 🗂️ Estrutura do projeto
+
+```text
+site_barbearia/
+├── index.html                   # Página inicial com serviços, galeria e agendamento via WhatsApp
+├── css/                         # Estilos do site
+│   └── style.css                # Layout, identidade visual e adaptação para telas menores
+├── images/                      # Arquivos de imagem da barbearia
+│   ├── logo.png                 # Logotipo exibido no cabeçalho
+│   └── favicon.ico              # Ícone do site
+├── docs/                        # Arquivos de apoio à documentação
+│   └── images/                  # Imagens usadas no README
+│       └── pagina-inicial.webp  # Captura da página inicial com o cabeçalho
+├── about.html                   # Redireciona para a seção sobre a barbearia
+├── form.html                    # Redireciona para a seção de agendamento
+├── formAction.html              # Atalho legado para o agendamento
+└── README.md                    # Documentação do projeto
+```
+
 ## 🚀 Como executar
 
 Na raiz do projeto, inicie um servidor estático:
