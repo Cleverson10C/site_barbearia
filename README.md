@@ -6,7 +6,16 @@
 
 ## 📋 Sobre o projeto
 
-Site estático para apresentar os serviços e facilitar o contato com a Barbearia Estilo. O agendamento é combinado diretamente com o proprietário pelo WhatsApp.
+O **Barbearia Estilo** é um site estático para que alguém possa conhecer a barbearia, consultar serviços e combinar o próximo atendimento pelo celular.
+
+### Como funciona na prática
+
+1. A página apresenta opções como corte masculino, barba e o combo, além de uma galeria e informações de contato.
+2. Ao tocar no botão de agendamento, o visitante abre uma conversa no WhatsApp com uma mensagem pronta. O horário é combinado diretamente com a barbearia.
+
+### Como o projeto é construído
+
+A página usa HTML, CSS e JavaScript, e o agendamento acontece fora do site, na conversa pelo WhatsApp.
 
 ## ✨ Funcionalidades
 
